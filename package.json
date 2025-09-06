@@ -1,0 +1,15 @@
+{
+  "name": "projeto-ntt-data",
+  "version": "1.0.0",
+  "description": "NTT Data",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "cypress.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "cypress": "^15.1.0"
+  }
+}
