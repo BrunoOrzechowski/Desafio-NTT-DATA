@@ -4,17 +4,17 @@ Cenários de Teste
 
  Frontend
 
-1.  Login com sucesso\
-2.  Cadastro de novo usuário\
-3.  Adicionar produto ao carrinho\
+1.  Login com sucesso
+2.  Cadastro de novo usuário
+3.  Adicionar produto ao carrinho
 4.  Listar usuários
 
  API
 
-5.  Criar usuário com sucesso\
-6.  Login via API (retorno de token)\
-7.  Listar produtos cadastrados\
-8.  Listar usuários cadastrados\
+5.  Criar usuário com sucesso
+6.  Login via API (retorno de token)
+7.  Listar produtos cadastrados
+8.  Listar usuários cadastrados
 9.  Produtos acima de R\$1000 (exibindo quantidade)
 
 
@@ -49,18 +49,18 @@ npx cypress run
 
 Tecnologias utilizadas
 
--   [Cypress](https://www.cypress.io/)\
--   [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)\
+-   [Cypress](https://www.cypress.io/)
+-   [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 -   [Node.js](https://nodejs.org/)
 
 
 
 Critérios atendidos
 
--   Adoção de boas práticas de desenvolvimento\
--   Assertivas claras e objetivas\
--   Estrutura organizada dos cenários\
--   Utilização de comandos nativos do Cypress\
+-   Adoção de boas práticas de desenvolvimento
+-   Assertivas claras e objetivas
+-   Estrutura organizada dos cenários
+-   Utilização de comandos nativos do Cypress
 -   Commits descritivos
 
 
